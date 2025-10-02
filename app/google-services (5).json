@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "57053797329",
+    "project_id": "aidkriya-2606a",
+    "storage_bucket": "aidkriya-2606a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:57053797329:android:937915a6f716b8e3c4def0",
+        "android_client_info": {
+          "package_name": "com.example.aidkriya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAveBlmDyMEi-7nt7Kszsr9Rm2UnCfqf3U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
